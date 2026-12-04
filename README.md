@@ -2,15 +2,22 @@
   <img src="banner261.jpg" alt="header" width="640"/>
 </p>
 
-<p >
-  <strong>INTJ-S, 🐍, 🌐 </strong> — Desenvolvedor Python/JavaScript tentando simplificar problemas reais com código — de preferência com impacto positivo e sustentável.
+### 👋 Olá, eu sou o Ivan
 
-Low profile: estudo, codo e tento equilibrar o tempo entre projetos, um café decente, uma cerveja ocasional e conversas aleatórias.
+Desenvolvedor **Python / TypeScript** em transição para a **área de Dados**, focado em automação, manipulação de dados, SQL e construção de soluções simples para problemas reais.
 
-Curto tecnologia, fotografia, boas práticas e aprender como as coisas realmente funcionam.</p>
+Low profile: estudo, codo e tento equilibrar o tempo entre projetos, um café decente, fotografia e aprender como as coisas realmente funcionam.
 
-<p> Se o que eu construo — ou penso — te interessar eu tô por aqui:
+---
 
-<br>🦋 [Bluesky](https://bsky.app/profile/jotaapenas.bsky.social) | [✍️ LinkedIn](https://linkedin.com/in/ivan-fo-junior) | [📩 Gmail](mailto:contato.ivanfrancajr@gmail.com).
-</p>
+### 🛠️ Stack & Foco Atual
 
+- **Dados & Automação:** Python, SQL (MySQL), scripts de automação e ETL
+- **Backend & APIs:** Node.js, TypeScript, REST APIs, modelagem de banco de dados
+- **Em evolução:** Análise exploratória de dados, pipelines e boas práticas de engenharia de dados
+
+---
+
+### 📫 Onde me encontrar
+
+🦋 [Bluesky](https://bsky.app/profile/jotaapenas.bsky.social) · 💼 [LinkedIn](https://linkedin.com/in/ivan-fo-junior) · 📩 [Email](mailto:contato.ivanfrancajr@gmail.com)
